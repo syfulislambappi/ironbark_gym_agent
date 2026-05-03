@@ -1,18 +1,3 @@
-## 📈 Future Enhancements
-* **Multi-Modal Support:** Allow the AI to process and return images (e.g., gym floor plans).
-* **Booking Integration:** Connect the agent to a calendar API to allow users to book classes directly through the chat.
-* **Analytics Dashboard:** Implement tracking to monitor the most frequently asked questions, providing valuable marketing insights.
-
-## 📬 Contact
-**Syful Islam**  
-Data & AI Professional | Machine Learning & Automation  
-✉️ syfulislambappi@gmail.com  
-🔗Here is a professional, client-ready `README.md` file designed to make your repository stand out. It focuses not just on the code, but on the **business value** of the project—which is exactly what potential clients or employers look for when evaluating an AI portfolio.
-
-Copy and paste the text below into a file named `README.md` in the root of your project folder.
-
-***
-```markdown
 # 🏋️ Ironbark Athletics: AI Concierge (RAG Agent)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
