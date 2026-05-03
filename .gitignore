@@ -1,0 +1,35 @@
+# ==========================================
+# IRONBARK GYM - GITIGNORE
+# ==========================================
+
+# --- Security & Credentials ---
+# NEVER commit your API keys!
+.env
+.env.*
+
+# --- Virtual Environments ---
+# No need to upload the massive folder of installed packages
+venv/
+env/
+.venv/
+
+# --- Project Data ---
+# Do not commit the raw proprietary PDFs to a public repository
+data/raw_pdfs/
+*.pdf
+
+# --- Python Cache ---
+# These are temporary files Python creates to run faster
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Streamlit ---
+# Ignores local Streamlit configuration settings
+.streamlit/
+
+# --- OS Generated Files ---
+# Stops annoying hidden system files from uploading
+.DS_Store
+Thumbs.db
